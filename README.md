@@ -52,7 +52,7 @@ When new scenarios are added, run `git pull` inside the `cka-practice-labs` fold
 | 3 | Gateway API | Gateway API CRDs v1.1.0. In namespace `web-app`: `web-deployment`, `web-service`, TLS secret `web-tls` and Ingress `web`. GatewayClass `nginx-class`. |
 | 4 | Resource Request | Deployment `wordpress` (3 replicas, with an init container) in `default`. |
 | 5 | Storage Class | Nothing. Solve it directly from the video. |
-| 6 | PriorityClass | Namespace `priority`, PriorityClass `high-priority` and Deployment `busybox-logger`. |
+| 6 | PriorityClass | Namespace `priority`, PriorityClass `highest-user-priority` and Deployment `busybox-logger`. |
 | 7 | Ingress | Namespace `echo-sound` and Deployment `echoserver-deployment`. |
 | 8 | CRDs | cert-manager CRDs v1.14.0. |
 | 9 | Network Policy | Namespaces `frontend` and `backend`, one Deployment in each, and Service `backend-service`. |
