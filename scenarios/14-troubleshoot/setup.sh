@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Scenario 14: BONUS: Hardest CKA Question (TROUBLESHOOT)
+# Scenario 14: BONUS: Troubleshooting
 #
 # Breaks the control plane on purpose. The guide makes these edits with vi;
 # this script makes the same edits with sed. The original manifests are

@@ -2,7 +2,7 @@
 
 Ready-made environments for the IT Kiddie CKA practice scenarios. Clone this repository in the Killercoda Kubernetes playground and run one command. All the scenarios are set up and you can solve the questions from the videos.
 
-▶️ **Video solutions for every question:** [Practice Questions CKA EXAM 2026 (YouTube playlist)](https://www.youtube.com/playlist?list=PLkDZsCgo3Isr4NB5cmyqG7OZwYEx5XOjM)
+▶️ **Video solutions for every scenario:** [IT Kiddie CKA practice playlist on YouTube](https://www.youtube.com/playlist?list=PLkDZsCgo3Isr4NB5cmyqG7OZwYEx5XOjM)
 
 ## Quick start
 
@@ -60,7 +60,7 @@ When new scenarios are added, run `git pull` inside the `cka-practice-labs` fold
 | 11 | CNI | Nothing. Solve it directly from the video. |
 | 12 | PVC | Namespace `mariadb`, PersistentVolume `pv-mariadb` and the file `~/mariadb-deploy.yaml`, which is **not** applied. |
 | 13 | CRI-dockerd | Nothing. Solve it directly from the video. |
-| 14 | BONUS: Hardest CKA Question (Troubleshoot) | Breaks the control plane on purpose. See below. |
+| 14 | BONUS: Troubleshooting | Breaks the control plane on purpose. See below. |
 | 15 | Scheduling | Nothing. Solve it directly from the video. |
 | 16 | Node Port | Namespace `relative` and Deployment `nodeport-deployment` (2 replicas). |
 | 17 | TLS | Namespace `nginx-static`, TLS secret `nginx-tls`, ConfigMap `nginx-config`, Deployment and Service `nginx-static` on port 443. Leaves `~/tls.crt` and `~/tls.key` in your home directory. |
@@ -99,6 +99,14 @@ Each folder in [`scenarios/`](scenarios) contains the YAML files from the guide 
 - Los escenarios 4 y 14 no se incluyen en `setup all`: el 4 usa el mismo Deployment `wordpress` que el 2, y el 14 rompe el clúster a propósito. Prepáralos aparte cuando llegues a ellos con `./cka.sh setup 4` y `./cka.sh setup 14`. Deja el 14 para el final. Para restaurar el clúster, ejecuta `./cka.sh cleanup 14`.
 - `./cka.sh list` muestra todos los escenarios.
 - Para descargar escenarios nuevos, ejecuta `git pull` dentro de la carpeta `cka-practice-labs`.
+
+## License
+
+© IT Kiddie LLC. Scenarios and scripts licensed under [CC BY-NC-SA 4.0](LICENSE): free for personal study and sharing with attribution, no commercial use.
+
+These are original practice scenarios by IT Kiddie; they are not questions from the real CKA exam. Not affiliated with the Linux Foundation or the CNCF. Kubernetes and CKA are trademarks of the Linux Foundation.
+
+**Licencia (español):** © IT Kiddie LLC. Los escenarios y scripts se publican bajo [CC BY-NC-SA 4.0](LICENSE): gratis para estudiar y compartir citando a IT Kiddie, sin uso comercial. Son escenarios de práctica originales de IT Kiddie, no preguntas del examen CKA real. Sin afiliación con la Linux Foundation ni la CNCF. Kubernetes y CKA son marcas de la Linux Foundation.
 
 ---
 
