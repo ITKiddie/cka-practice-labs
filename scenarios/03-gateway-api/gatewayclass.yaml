@@ -3,4 +3,4 @@ kind: GatewayClass
 metadata:
   name: nginx-class
 spec:
-  controllerName: example.net/nginx-gateway-controller
+  controllerName: gateway.nginx.org/nginx-gateway-controller
